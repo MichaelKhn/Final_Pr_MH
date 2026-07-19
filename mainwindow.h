@@ -16,11 +16,16 @@ public:
 
 private slots:
     void on_startButton_clicked();
+    void on_stopButton_clicked();
+    void on_threadSlider_valueChange(int value);
+
     void handleSuccess(unsigned long long value, int steps, int durationMs);
     void handleError();
+    void handleStoped();
 
 private:
     Ui::MainWindow *ui;
     Collatz *m_worker = nullptr;
+    unsigned int maxThreads = 1;
 };
 #endif // MAINWINDOW_H

@@ -390,6 +390,14 @@ D:/Qt/6.11.1/msvc2022_64/include/QtGui/qinputmethod.h
 D:/Qt/6.11.1/msvc2022_64/include/QtCore/qlocale.h
 D:/Qt/6.11.1/msvc2022_64/include/QtGui/qguiapplication_platform.h
 D:/Qt/6.11.1/msvc2022_64/include/QtGui/qguiapplication.h
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/QGridLayout
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qgridlayout.h
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qlayout.h
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qlayoutitem.h
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qboxlayout.h
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qlayout.h
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qgridlayout.h
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/QHBoxLayout
 D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/QLabel
 D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qlabel.h
 D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qframe.h
@@ -405,6 +413,10 @@ D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qmenu.h
 D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/QPushButton
 D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qpushbutton.h
 D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qabstractbutton.h
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/QSlider
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qslider.h
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qabstractslider.h
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/QSpacerItem
 D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/QSpinBox
 D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qspinbox.h
 D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qabstractspinbox.h
@@ -412,4 +424,5 @@ D:/Qt/6.11.1/msvc2022_64/include/QtGui/qvalidator.h
 D:/Qt/6.11.1/msvc2022_64/include/QtCore/qregularexpression.h
 D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/QStatusBar
 D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/qstatusbar.h
+D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/QVBoxLayout
 D:/Qt/6.11.1/msvc2022_64/include/QtWidgets/QWidget

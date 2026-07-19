@@ -390,6 +390,6 @@ D:/ConsoleApplication1/Final_PRJCT/mainwindow.h
  mdp:D:/Visual Studio/VC/Tools/MSVC/14.50.35717/include/yvals.h
  mdp:D:/Visual Studio/VC/Tools/MSVC/14.50.35717/include/yvals_core.h
 D:/ConsoleApplication1/Final_PRJCT/collatz.cpp
+D:/ConsoleApplication1/Final_PRJCT/main.cpp
 D:/ConsoleApplication1/Final_PRJCT/mainwindow.cpp
  uic:ui_mainwindow.h
-D:/ConsoleApplication1/Final_PRJCT/main.cpp

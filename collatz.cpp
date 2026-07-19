@@ -1,13 +1,20 @@
 #include "collatz.h"
 #include <chrono>
-Collatz::Collatz(unsigned long long VtC, QObject *parent): QThread(parent)
+Collatz::Collatz(unsigned long long VtC, unsigned int threadCount, QObject *parent): QThread(parent)
     , steps(0)
     , value(0)
     , FailedValue(0)
     , fail(false)
     , counter(0)
     , ValueToCalc(VtC)
+    , threads(threadCount)
 {}
+
+void Collatz::cancel()
+{
+    canceled.store(true);
+    fail.store(true);
+}
 void Collatz::Collatz_calc()
 {
     while (true)
@@ -71,10 +78,10 @@ void Collatz::Collatz_calc()
 void Collatz::run()
 {
     auto StartTime = std::chrono::system_clock::now();
-    unsigned int trs = std::thread::hardware_concurrency();
+
 
     std::vector<std::thread*> TrArr;
-    for (size_t i = 0; i < trs; ++i)
+    for (size_t i = 0; i < threads; ++i)
     {
         TrArr.push_back(new std::thread(&Collatz::Collatz_calc, this));
     }
@@ -93,7 +100,10 @@ void Collatz::run()
 
 
     int duration =std::chrono::duration_cast<::std::chrono::milliseconds>(EndTime - StartTime).count();
-
+    if (canceled.load())
+    {
+        emit Stop();
+    }
     if(fail.load())
     {
         emit Fail();
